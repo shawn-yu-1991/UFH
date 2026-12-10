@@ -1,5 +1,6 @@
 ---
 name: ufh-week-report
+version: 1.0.0
 description: >-
   按织信生产环境开发工作量生成个人周报，并用 lark-cli 以 Ecodeify 应用身份写入本人的飞书临时周报文档。
   当用户要求生成、更新或重写个人周报、按工作量写周报时使用。依赖已安装的 informat 与 lark 技能。生产环境只读。
