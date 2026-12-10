@@ -6,8 +6,15 @@
 
 ## 安装
 
-1. 安装 informat 技能（织信）。本技能只通过它的 `scripts/call_informat.js` 读取生产数据。
-2. 安装 lark 技能，并确认本机可以运行 `lark-cli`。文档读写使用其中的 `lark-doc` 与 `lark-shared`。
+1. 安装 informat 技能（织信）。仓库：[informat-skills](https://github.com/informat365/informat-skills)。技能本体在该仓库的 `informat/` 目录。本技能只通过它的 `scripts/call_informat.js` 读取生产数据。
+2. 安装 lark 技能（飞书官方 CLI，内含 Agent Skills）。仓库：[larksuite/cli](https://github.com/larksuite/cli)。推荐安装：
+
+```bash
+npx @larksuite/cli@latest install
+```
+
+确认本机可以运行 `lark-cli`。文档读写使用其中的 `lark-doc` 与 `lark-shared`。
+
 3. 将本目录复制到 Cursor 个人技能目录，目录名建议 `ufh-week-report`。复制后的目录里必须有 `SKILL.md`。不要把某一位同事电脑上的绝对路径写进技能或配置。
 
 ## 变量设置

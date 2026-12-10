@@ -18,8 +18,8 @@ description: >-
 
 必须已安装。调用时使用当场定位到的路径，不要把某一台电脑上的绝对路径写进本技能：
 
-- informat 技能，并定位其 `scripts/call_informat.js`（常见相对位置是 `informat/scripts/call_informat.js` 或 `informat-skills/informat/scripts/call_informat.js`）
-- lark 技能：`lark-cli` 可用，文档操作遵循 `lark-doc` 与 `lark-shared`
+- informat 技能，仓库 [informat-skills](https://github.com/informat365/informat-skills)，技能本体在该仓库的 `informat/` 目录。定位其 `scripts/call_informat.js`（常见相对位置是 `informat/scripts/call_informat.js` 或 `informat-skills/informat/scripts/call_informat.js`）
+- lark 技能，仓库 [larksuite/cli](https://github.com/larksuite/cli)。`lark-cli` 可用，文档操作遵循 `lark-doc` 与 `lark-shared`
 
 两份云文档都必须已把 Ecodeify 应用授为管理员。缺任一文档的管理员授权就停止，不要生成。
 
